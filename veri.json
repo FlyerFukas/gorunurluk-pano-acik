@@ -1,0 +1,3270 @@
+{
+ "uretim": "2026-12-20T08:43:12",
+ "depo": "KULLANICI/DEPO",
+ "siteler": {
+  "demoa": {
+   "seri": [
+    {
+     "tarih": "2026-10-21",
+     "tiklama": 25,
+     "gosterim": 705,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-22",
+     "tiklama": 23,
+     "gosterim": 736,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-23",
+     "tiklama": 32,
+     "gosterim": 801,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-24",
+     "tiklama": 24,
+     "gosterim": 812,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-25",
+     "tiklama": 21,
+     "gosterim": 719,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-26",
+     "tiklama": 19,
+     "gosterim": 642,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-27",
+     "tiklama": 24,
+     "gosterim": 609,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-28",
+     "tiklama": 22,
+     "gosterim": 730,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-29",
+     "tiklama": 37,
+     "gosterim": 939,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-30",
+     "tiklama": 35,
+     "gosterim": 876,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-31",
+     "tiklama": 31,
+     "gosterim": 854,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-01",
+     "tiklama": 29,
+     "gosterim": 712,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-02",
+     "tiklama": 29,
+     "gosterim": 706,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-03",
+     "tiklama": 24,
+     "gosterim": 764,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-04",
+     "tiklama": 24,
+     "gosterim": 812,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-05",
+     "tiklama": 26,
+     "gosterim": 892,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-06",
+     "tiklama": 34,
+     "gosterim": 951,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-07",
+     "tiklama": 31,
+     "gosterim": 845,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-08",
+     "tiklama": 25,
+     "gosterim": 787,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-09",
+     "tiklama": 27,
+     "gosterim": 778,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-10",
+     "tiklama": 26,
+     "gosterim": 753,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-11",
+     "tiklama": 27,
+     "gosterim": 925,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-12",
+     "tiklama": 31,
+     "gosterim": 1096,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-13",
+     "tiklama": 43,
+     "gosterim": 1100,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-14",
+     "tiklama": 35,
+     "gosterim": 912,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-15",
+     "tiklama": 30,
+     "gosterim": 850,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-16",
+     "tiklama": 21,
+     "gosterim": 733,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-17",
+     "tiklama": 32,
+     "gosterim": 790,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-18",
+     "tiklama": 35,
+     "gosterim": 915,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-19",
+     "tiklama": 47,
+     "gosterim": 1167,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-20",
+     "tiklama": 36,
+     "gosterim": 1105,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-21",
+     "tiklama": 40,
+     "gosterim": 1062,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-22",
+     "tiklama": 33,
+     "gosterim": 871,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-23",
+     "tiklama": 35,
+     "gosterim": 891,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-24",
+     "tiklama": 33,
+     "gosterim": 824,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-25",
+     "tiklama": 31,
+     "gosterim": 960,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-26",
+     "tiklama": 47,
+     "gosterim": 1186,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-27",
+     "tiklama": 47,
+     "gosterim": 1177,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-28",
+     "tiklama": 36,
+     "gosterim": 1136,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-29",
+     "tiklama": 29,
+     "gosterim": 961,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-30",
+     "tiklama": 25,
+     "gosterim": 845,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-01",
+     "tiklama": 40,
+     "gosterim": 976,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-02",
+     "tiklama": 30,
+     "gosterim": 1033,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-03",
+     "tiklama": 47,
+     "gosterim": 1336,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-04",
+     "tiklama": 39,
+     "gosterim": 1265,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-05",
+     "tiklama": 47,
+     "gosterim": 1216,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-06",
+     "tiklama": 35,
+     "gosterim": 1043,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-07",
+     "tiklama": 36,
+     "gosterim": 893,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-08",
+     "tiklama": 32,
+     "gosterim": 929,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-09",
+     "tiklama": 36,
+     "gosterim": 1220,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-10",
+     "tiklama": 55,
+     "gosterim": 1361,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-11",
+     "tiklama": 53,
+     "gosterim": 1388,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-12",
+     "tiklama": 40,
+     "gosterim": 1188,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-13",
+     "tiklama": 41,
+     "gosterim": 1049,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-14",
+     "tiklama": 33,
+     "gosterim": 983,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-15",
+     "tiklama": 45,
+     "gosterim": 1146,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-16",
+     "tiklama": 45,
+     "gosterim": 1316,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-17",
+     "tiklama": 52,
+     "gosterim": 1383,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-18",
+     "tiklama": 45,
+     "gosterim": 1430,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-19",
+     "tiklama": 39,
+     "gosterim": 1317,
+     "pozisyon": 0
+    }
+   ],
+   "son28": {
+    "tiklama": 1106,
+    "gosterim": 31323
+   },
+   "onceki28": {
+    "tiklama": 841,
+    "gosterim": 24024
+   },
+   "sorgular": [
+    {
+     "sorgu": "örnek arama 1",
+     "tiklama": 0,
+     "gosterim": 1671,
+     "pozisyon": 4.8768
+    },
+    {
+     "sorgu": "örnek arama 2",
+     "tiklama": 0,
+     "gosterim": 635,
+     "pozisyon": 5.6996
+    },
+    {
+     "sorgu": "örnek arama 3",
+     "tiklama": 0,
+     "gosterim": 285,
+     "pozisyon": 6.4827
+    },
+    {
+     "sorgu": "örnek arama 4",
+     "tiklama": 0,
+     "gosterim": 219,
+     "pozisyon": 10.1771
+    },
+    {
+     "sorgu": "örnek arama 5",
+     "tiklama": 0,
+     "gosterim": 187,
+     "pozisyon": 5.5801
+    },
+    {
+     "sorgu": "örnek arama 6",
+     "tiklama": 0,
+     "gosterim": 150,
+     "pozisyon": 6.1573
+    },
+    {
+     "sorgu": "örnek arama 7",
+     "tiklama": 0,
+     "gosterim": 356,
+     "pozisyon": 10.631
+    },
+    {
+     "sorgu": "örnek arama 8",
+     "tiklama": 0,
+     "gosterim": 157,
+     "pozisyon": 7.5143
+    },
+    {
+     "sorgu": "örnek arama 9",
+     "tiklama": 0,
+     "gosterim": 125,
+     "pozisyon": 6.6765
+    },
+    {
+     "sorgu": "örnek arama 10",
+     "tiklama": 0,
+     "gosterim": 234,
+     "pozisyon": 9.1512
+    },
+    {
+     "sorgu": "örnek arama 11",
+     "tiklama": 0,
+     "gosterim": 38,
+     "pozisyon": 24.3707
+    },
+    {
+     "sorgu": "örnek arama 12",
+     "tiklama": 0,
+     "gosterim": 44,
+     "pozisyon": 10.5895
+    }
+   ],
+   "sayfalar": [
+    {
+     "sayfa": "https://demo.example/sayfa/1",
+     "tiklama": 0,
+     "gosterim": 1667,
+     "pozisyon": 6.2444
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/2",
+     "tiklama": 0,
+     "gosterim": 428,
+     "pozisyon": 4.4513
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/3",
+     "tiklama": 0,
+     "gosterim": 224,
+     "pozisyon": 6.9563
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/4",
+     "tiklama": 0,
+     "gosterim": 291,
+     "pozisyon": 11.1153
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/5",
+     "tiklama": 0,
+     "gosterim": 336,
+     "pozisyon": 6.6431
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/6",
+     "tiklama": 0,
+     "gosterim": 419,
+     "pozisyon": 9.0979
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/7",
+     "tiklama": 0,
+     "gosterim": 244,
+     "pozisyon": 9.2239
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/8",
+     "tiklama": 0,
+     "gosterim": 124,
+     "pozisyon": 6.6796
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/9",
+     "tiklama": 0,
+     "gosterim": 336,
+     "pozisyon": 10.1532
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/10",
+     "tiklama": 0,
+     "gosterim": 108,
+     "pozisyon": 8.1317
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/11",
+     "tiklama": 0,
+     "gosterim": 214,
+     "pozisyon": 44.2071
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/12",
+     "tiklama": 0,
+     "gosterim": 78,
+     "pozisyon": 78.2232
+    }
+   ],
+   "ulkeler": [
+    {
+     "ulke": "tur",
+     "tiklama": 31,
+     "gosterim": 3072,
+     "pozisyon": 29.0223
+    },
+    {
+     "ulke": "bgd",
+     "tiklama": 0,
+     "gosterim": 760,
+     "pozisyon": 6.0876
+    },
+    {
+     "ulke": "bra",
+     "tiklama": 1,
+     "gosterim": 1201,
+     "pozisyon": 26.7151
+    },
+    {
+     "ulke": "usa",
+     "tiklama": 1,
+     "gosterim": 704,
+     "pozisyon": 24.2324
+    },
+    {
+     "ulke": "pak",
+     "tiklama": 0,
+     "gosterim": 680,
+     "pozisyon": 32.0448
+    },
+    {
+     "ulke": "ind",
+     "tiklama": 0,
+     "gosterim": 329,
+     "pozisyon": 17.5664
+    },
+    {
+     "ulke": "vnm",
+     "tiklama": 0,
+     "gosterim": 390,
+     "pozisyon": 29.8755
+    },
+    {
+     "ulke": "arg",
+     "tiklama": 0,
+     "gosterim": 171,
+     "pozisyon": 36.4142
+    },
+    {
+     "ulke": "gbr",
+     "tiklama": 0,
+     "gosterim": 333,
+     "pozisyon": 38.1674
+    },
+    {
+     "ulke": "mar",
+     "tiklama": 0,
+     "gosterim": 154,
+     "pozisyon": 29.9067
+    },
+    {
+     "ulke": "esp",
+     "tiklama": 1,
+     "gosterim": 127,
+     "pozisyon": 27.3844
+    },
+    {
+     "ulke": "kor",
+     "tiklama": 0,
+     "gosterim": 140,
+     "pozisyon": 12.0764
+    }
+   ],
+   "firsatlar": [
+    {
+     "sira": 2,
+     "tur": "sayfa türü",
+     "ad": "örnek arama 13",
+     "gosterim": 4906,
+     "pozisyon": 23.3417,
+     "ek_tik_30g": 69.2363,
+     "ek_tik_30g_alt": 27.3931,
+     "ek_tik_30g_ust": 103.0415,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 9,
+     "tur": "cihaz",
+     "ad": "DESKTOP",
+     "gosterim": 15338,
+     "pozisyon": 24.8005,
+     "ek_tik_30g": 64.0098,
+     "ek_tik_30g_alt": 28.4517,
+     "ek_tik_30g_ust": 78.7233,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 11,
+     "tur": "ülke",
+     "ad": "bgd",
+     "gosterim": 562,
+     "pozisyon": 12.0003,
+     "ek_tik_30g": 14.2649,
+     "ek_tik_30g_alt": 9.5297,
+     "ek_tik_30g_ust": 14.0301,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 36,
+     "tur": "ülke x sayfa türü",
+     "ad": "örnek arama 14",
+     "gosterim": 1543,
+     "pozisyon": 8.7797,
+     "ek_tik_30g": 10.1737,
+     "ek_tik_30g_alt": 9.1856,
+     "ek_tik_30g_ust": 14.072,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 71,
+     "tur": "sayfa türü",
+     "ad": "örnek arama 15",
+     "gosterim": 1662,
+     "pozisyon": 53.511,
+     "ek_tik_30g": 5.1046,
+     "ek_tik_30g_alt": 0.4184,
+     "ek_tik_30g_ust": 13.7077,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 110,
+     "tur": "ülke",
+     "ad": "bra",
+     "gosterim": 584,
+     "pozisyon": 37.5702,
+     "ek_tik_30g": 5.4472,
+     "ek_tik_30g_alt": 2.3874,
+     "ek_tik_30g_ust": 7.7548,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 101,
+     "tur": "ülke x sayfa türü",
+     "ad": "örnek arama 16",
+     "gosterim": 1062,
+     "pozisyon": 67,
+     "ek_tik_30g": 4.3826,
+     "ek_tik_30g_alt": 1.6119,
+     "ek_tik_30g_ust": 8.4067,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 84,
+     "tur": "cihaz",
+     "ad": "MOBILE",
+     "gosterim": 1423,
+     "pozisyon": 48.2936,
+     "ek_tik_30g": 5.445,
+     "ek_tik_30g_alt": -8.617,
+     "ek_tik_30g_ust": 26.4615,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 63,
+     "tur": "sayfa türü",
+     "ad": "örnek arama 17",
+     "gosterim": 706,
+     "pozisyon": 32.8173,
+     "ek_tik_30g": 3.7845,
+     "ek_tik_30g_alt": 2.8282,
+     "ek_tik_30g_ust": 4.7874,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 107,
+     "tur": "sayfa türü",
+     "ad": "örnek arama 18",
+     "gosterim": 170,
+     "pozisyon": 46.4509,
+     "ek_tik_30g": 3.5319,
+     "ek_tik_30g_alt": 1.6416,
+     "ek_tik_30g_ust": 7.1629,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 82,
+     "tur": "ülke",
+     "ad": "pak",
+     "gosterim": 544,
+     "pozisyon": 39.1962,
+     "ek_tik_30g": 2.8623,
+     "ek_tik_30g_alt": 1.2775,
+     "ek_tik_30g_ust": 5.1966,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 106,
+     "tur": "ülke",
+     "ad": "ind",
+     "gosterim": 272,
+     "pozisyon": 17.465,
+     "ek_tik_30g": 4.4361,
+     "ek_tik_30g_alt": 2.1836,
+     "ek_tik_30g_ust": 5.7033,
+     "kanit": "Örnek kanıt satırı"
+    }
+   ],
+   "yapay_zeka_botlari": [
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "GoogleOther",
+     "istek": 97993
+    },
+    {
+     "sinif": "yapay zekâ arama",
+     "bot_adi": "OAI-SearchBot",
+     "istek": 28355
+    },
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "Meta-ExternalAgent",
+     "istek": 13419
+    },
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "GPTBot",
+     "istek": 3787
+    },
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "ClaudeBot",
+     "istek": 4712
+    }
+   ],
+   "cloudflare_donem": [
+    "2026-11-14",
+    "2026-12-13"
+   ],
+   "cloudflare_istek": 460488,
+   "seo": {
+    "gun": "2026-12-14",
+    "genel": 78,
+    "sayfa": 34,
+    "kategoriler": [
+     {
+      "kategori": "eeat",
+      "puan": 84,
+      "gecen": 262,
+      "uyari": 76,
+      "hata": 0
+     },
+     {
+      "kategori": "perf",
+      "puan": 95,
+      "gecen": 313,
+      "uyari": 193,
+      "hata": 5
+     },
+     {
+      "kategori": "social",
+      "puan": 63,
+      "gecen": 255,
+      "uyari": 31,
+      "hata": 0
+     },
+     {
+      "kategori": "content",
+      "puan": 91,
+      "gecen": 454,
+      "uyari": 33,
+      "hata": 15
+     },
+     {
+      "kategori": "geo",
+      "puan": 77,
+      "gecen": 211,
+      "uyari": 110,
+      "hata": 1
+     },
+     {
+      "kategori": "security",
+      "puan": 65,
+      "gecen": 627,
+      "uyari": 187,
+      "hata": 0
+     },
+     {
+      "kategori": "links",
+      "puan": 72,
+      "gecen": 218,
+      "uyari": 28,
+      "hata": 1
+     },
+     {
+      "kategori": "schema",
+      "puan": 69,
+      "gecen": 148,
+      "uyari": 33,
+      "hata": 0
+     },
+     {
+      "kategori": "a11y",
+      "puan": 85,
+      "gecen": 550,
+      "uyari": 76,
+      "hata": 1
+     },
+     {
+      "kategori": "crawl",
+      "puan": 92,
+      "gecen": 754,
+      "uyari": 16,
+      "hata": 0
+     },
+     {
+      "kategori": "core",
+      "puan": 77,
+      "gecen": 330,
+      "uyari": 11,
+      "hata": 1
+     },
+     {
+      "kategori": "url",
+      "puan": 86,
+      "gecen": 368,
+      "uyari": 2,
+      "hata": 0
+     }
+    ],
+    "bulgular": [
+     {
+      "kategori": "perf",
+      "kural": "perf-dom-size",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/13"
+     },
+     {
+      "kategori": "geo",
+      "kural": "geo-schema-drift",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/14"
+     },
+     {
+      "kategori": "a11y",
+      "kural": "a11y-link-text",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/13"
+     },
+     {
+      "kategori": "perf",
+      "kural": "perf-page-weight",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/13"
+     },
+     {
+      "kategori": "htmlval",
+      "kural": "htmlval-size-limit",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/13"
+     },
+     {
+      "kategori": "a11y",
+      "kural": "a11y-link-text",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/15"
+     },
+     {
+      "kategori": "content",
+      "kural": "content-text-html-ratio",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/16"
+     },
+     {
+      "kategori": "content",
+      "kural": "content-text-html-ratio",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/17"
+     },
+     {
+      "kategori": "content",
+      "kural": "content-text-html-ratio",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/18"
+     },
+     {
+      "kategori": "content",
+      "kural": "content-text-html-ratio",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/19"
+     },
+     {
+      "kategori": "content",
+      "kural": "content-text-html-ratio",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/20"
+     },
+     {
+      "kategori": "content",
+      "kural": "content-text-html-ratio",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/21"
+     }
+    ]
+   }
+  },
+  "demob": {
+   "seri": [
+    {
+     "tarih": "2026-10-21",
+     "tiklama": 38,
+     "gosterim": 993,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-22",
+     "tiklama": 41,
+     "gosterim": 1117,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-23",
+     "tiklama": 38,
+     "gosterim": 1174,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-24",
+     "tiklama": 35,
+     "gosterim": 1091,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-25",
+     "tiklama": 35,
+     "gosterim": 929,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-26",
+     "tiklama": 28,
+     "gosterim": 881,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-27",
+     "tiklama": 35,
+     "gosterim": 962,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-28",
+     "tiklama": 30,
+     "gosterim": 1052,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-29",
+     "tiklama": 37,
+     "gosterim": 1192,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-30",
+     "tiklama": 43,
+     "gosterim": 1264,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-10-31",
+     "tiklama": 44,
+     "gosterim": 1210,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-01",
+     "tiklama": 35,
+     "gosterim": 1062,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-02",
+     "tiklama": 36,
+     "gosterim": 952,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-03",
+     "tiklama": 33,
+     "gosterim": 1026,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-04",
+     "tiklama": 47,
+     "gosterim": 1189,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-05",
+     "tiklama": 54,
+     "gosterim": 1321,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-06",
+     "tiklama": 50,
+     "gosterim": 1430,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-07",
+     "tiklama": 38,
+     "gosterim": 1252,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-08",
+     "tiklama": 46,
+     "gosterim": 1155,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-09",
+     "tiklama": 37,
+     "gosterim": 1001,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-10",
+     "tiklama": 41,
+     "gosterim": 1090,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-11",
+     "tiklama": 44,
+     "gosterim": 1152,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-12",
+     "tiklama": 51,
+     "gosterim": 1400,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-13",
+     "tiklama": 51,
+     "gosterim": 1417,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-14",
+     "tiklama": 51,
+     "gosterim": 1400,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-15",
+     "tiklama": 35,
+     "gosterim": 1220,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-16",
+     "tiklama": 34,
+     "gosterim": 1021,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-17",
+     "tiklama": 36,
+     "gosterim": 1158,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-18",
+     "tiklama": 49,
+     "gosterim": 1343,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-19",
+     "tiklama": 47,
+     "gosterim": 1373,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-20",
+     "tiklama": 42,
+     "gosterim": 1470,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-21",
+     "tiklama": 43,
+     "gosterim": 1352,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-22",
+     "tiklama": 37,
+     "gosterim": 1197,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-23",
+     "tiklama": 36,
+     "gosterim": 1069,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-24",
+     "tiklama": 43,
+     "gosterim": 1185,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-25",
+     "tiklama": 44,
+     "gosterim": 1413,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-26",
+     "tiklama": 47,
+     "gosterim": 1684,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-27",
+     "tiklama": 51,
+     "gosterim": 1615,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-28",
+     "tiklama": 45,
+     "gosterim": 1509,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-29",
+     "tiklama": 46,
+     "gosterim": 1415,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-11-30",
+     "tiklama": 41,
+     "gosterim": 1138,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-01",
+     "tiklama": 42,
+     "gosterim": 1202,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-02",
+     "tiklama": 51,
+     "gosterim": 1444,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-03",
+     "tiklama": 70,
+     "gosterim": 1805,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-04",
+     "tiklama": 66,
+     "gosterim": 1720,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-05",
+     "tiklama": 55,
+     "gosterim": 1663,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-06",
+     "tiklama": 48,
+     "gosterim": 1345,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-07",
+     "tiklama": 53,
+     "gosterim": 1318,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-08",
+     "tiklama": 53,
+     "gosterim": 1465,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-09",
+     "tiklama": 61,
+     "gosterim": 1533,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-10",
+     "tiklama": 48,
+     "gosterim": 1639,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-11",
+     "tiklama": 67,
+     "gosterim": 1864,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-12",
+     "tiklama": 59,
+     "gosterim": 1621,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-13",
+     "tiklama": 53,
+     "gosterim": 1603,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-14",
+     "tiklama": 42,
+     "gosterim": 1364,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-15",
+     "tiklama": 57,
+     "gosterim": 1393,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-16",
+     "tiklama": 66,
+     "gosterim": 1627,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-17",
+     "tiklama": 72,
+     "gosterim": 2006,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-18",
+     "tiklama": 76,
+     "gosterim": 1873,
+     "pozisyon": 0
+    },
+    {
+     "tarih": "2026-12-19",
+     "tiklama": 61,
+     "gosterim": 1814,
+     "pozisyon": 0
+    }
+   ],
+   "son28": {
+    "tiklama": 1490,
+    "gosterim": 42524
+   },
+   "onceki28": {
+    "tiklama": 1152,
+    "gosterim": 33274
+   },
+   "sorgular": [
+    {
+     "sorgu": "örnek arama 1",
+     "tiklama": 0,
+     "gosterim": 4331,
+     "pozisyon": 8.5074
+    },
+    {
+     "sorgu": "örnek arama 19",
+     "tiklama": 0,
+     "gosterim": 1372,
+     "pozisyon": 5.1333
+    },
+    {
+     "sorgu": "örnek arama 3",
+     "tiklama": 0,
+     "gosterim": 1409,
+     "pozisyon": 6.89
+    },
+    {
+     "sorgu": "örnek arama 5",
+     "tiklama": 0,
+     "gosterim": 2052,
+     "pozisyon": 9.5542
+    },
+    {
+     "sorgu": "örnek arama 9",
+     "tiklama": 0,
+     "gosterim": 186,
+     "pozisyon": 12.6099
+    },
+    {
+     "sorgu": "örnek arama 20",
+     "tiklama": 0,
+     "gosterim": 155,
+     "pozisyon": 11.3074
+    },
+    {
+     "sorgu": "örnek arama 21",
+     "tiklama": 0,
+     "gosterim": 117,
+     "pozisyon": 9.2015
+    },
+    {
+     "sorgu": "örnek arama 22",
+     "tiklama": 0,
+     "gosterim": 273,
+     "pozisyon": 9.3314
+    },
+    {
+     "sorgu": "örnek arama 23",
+     "tiklama": 0,
+     "gosterim": 59,
+     "pozisyon": 7.9496
+    },
+    {
+     "sorgu": "örnek arama 24",
+     "tiklama": 0,
+     "gosterim": 121,
+     "pozisyon": 4.8389
+    },
+    {
+     "sorgu": "örnek arama 25",
+     "tiklama": 0,
+     "gosterim": 99,
+     "pozisyon": 5.1562
+    },
+    {
+     "sorgu": "örnek arama 26",
+     "tiklama": 0,
+     "gosterim": 76,
+     "pozisyon": 13.1089
+    }
+   ],
+   "sayfalar": [
+    {
+     "sayfa": "https://demo.example/sayfa/22",
+     "tiklama": 0,
+     "gosterim": 1201,
+     "pozisyon": 5.4463
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/23",
+     "tiklama": 0,
+     "gosterim": 1789,
+     "pozisyon": 6.3202
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/24",
+     "tiklama": 1,
+     "gosterim": 2129,
+     "pozisyon": 10.8476
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/25",
+     "tiklama": 0,
+     "gosterim": 1395,
+     "pozisyon": 8.0792
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/26",
+     "tiklama": 0,
+     "gosterim": 680,
+     "pozisyon": 47.6074
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/27",
+     "tiklama": 0,
+     "gosterim": 477,
+     "pozisyon": 15.4778
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/28",
+     "tiklama": 1,
+     "gosterim": 735,
+     "pozisyon": 6.8341
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/29",
+     "tiklama": 1,
+     "gosterim": 691,
+     "pozisyon": 18.826
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/30",
+     "tiklama": 0,
+     "gosterim": 417,
+     "pozisyon": 11.0511
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/31",
+     "tiklama": 0,
+     "gosterim": 171,
+     "pozisyon": 32.9813
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/32",
+     "tiklama": 0,
+     "gosterim": 255,
+     "pozisyon": 9.5889
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/33",
+     "tiklama": 0,
+     "gosterim": 83,
+     "pozisyon": 15.6961
+    }
+   ],
+   "ulkeler": [
+    {
+     "ulke": "ind",
+     "tiklama": 0,
+     "gosterim": 2519,
+     "pozisyon": 12.6605
+    },
+    {
+     "ulke": "usa",
+     "tiklama": 5,
+     "gosterim": 2490,
+     "pozisyon": 27.6382
+    },
+    {
+     "ulke": "bra",
+     "tiklama": 0,
+     "gosterim": 2302,
+     "pozisyon": 24.6475
+    },
+    {
+     "ulke": "bgd",
+     "tiklama": 0,
+     "gosterim": 1782,
+     "pozisyon": 12.9293
+    },
+    {
+     "ulke": "mex",
+     "tiklama": 0,
+     "gosterim": 2392,
+     "pozisyon": 24.393
+    },
+    {
+     "ulke": "pak",
+     "tiklama": 1,
+     "gosterim": 767,
+     "pozisyon": 20.0206
+    },
+    {
+     "ulke": "esp",
+     "tiklama": 1,
+     "gosterim": 522,
+     "pozisyon": 38.3172
+    },
+    {
+     "ulke": "arg",
+     "tiklama": 0,
+     "gosterim": 1476,
+     "pozisyon": 39.0749
+    },
+    {
+     "ulke": "gbr",
+     "tiklama": 3,
+     "gosterim": 713,
+     "pozisyon": 24.2243
+    },
+    {
+     "ulke": "fra",
+     "tiklama": 3,
+     "gosterim": 1277,
+     "pozisyon": 18.1906
+    },
+    {
+     "ulke": "col",
+     "tiklama": 1,
+     "gosterim": 992,
+     "pozisyon": 15.0932
+    },
+    {
+     "ulke": "idn",
+     "tiklama": 0,
+     "gosterim": 397,
+     "pozisyon": 10.6022
+    }
+   ],
+   "firsatlar": [
+    {
+     "sira": 1,
+     "tur": "sayfa türü",
+     "ad": "örnek arama 13",
+     "gosterim": 27932,
+     "pozisyon": 21.7095,
+     "ek_tik_30g": 296.3539,
+     "ek_tik_30g_alt": 200.4308,
+     "ek_tik_30g_ust": 417.0603,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 3,
+     "tur": "cihaz",
+     "ad": "DESKTOP",
+     "gosterim": 9198,
+     "pozisyon": 25,
+     "ek_tik_30g": 221.4349,
+     "ek_tik_30g_alt": 111.9905,
+     "ek_tik_30g_ust": 503.6239,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 3,
+     "tur": "cihaz",
+     "ad": "MOBILE",
+     "gosterim": 8206,
+     "pozisyon": 31.2173,
+     "ek_tik_30g": 122.572,
+     "ek_tik_30g_alt": 40.6137,
+     "ek_tik_30g_ust": 183.3176,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 8,
+     "tur": "ülke",
+     "ad": "ind",
+     "gosterim": 2935,
+     "pozisyon": 13.9786,
+     "ek_tik_30g": 48.1542,
+     "ek_tik_30g_alt": 23.6801,
+     "ek_tik_30g_ust": 84.2811,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 5,
+     "tur": "ülke",
+     "ad": "bra",
+     "gosterim": 2427,
+     "pozisyon": 44.4763,
+     "ek_tik_30g": 36.6762,
+     "ek_tik_30g_alt": 13.9824,
+     "ek_tik_30g_ust": 42.6179,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 14,
+     "tur": "ülke",
+     "ad": "usa",
+     "gosterim": 1402,
+     "pozisyon": 38.0562,
+     "ek_tik_30g": 35.728,
+     "ek_tik_30g_alt": 9.1784,
+     "ek_tik_30g_ust": 43.85,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 13,
+     "tur": "ülke x sayfa türü",
+     "ad": "örnek arama 27",
+     "gosterim": 1188,
+     "pozisyon": 6.7459,
+     "ek_tik_30g": 34.3157,
+     "ek_tik_30g_alt": 14.8572,
+     "ek_tik_30g_ust": 58.371,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 5,
+     "tur": "sorgu",
+     "ad": "örnek arama 19",
+     "gosterim": 1501,
+     "pozisyon": 8.4213,
+     "ek_tik_30g": 17.3445,
+     "ek_tik_30g_alt": 11.9973,
+     "ek_tik_30g_ust": 53.2464,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 19,
+     "tur": "cihaz x sorgu",
+     "ad": "örnek arama 28",
+     "gosterim": 2852,
+     "pozisyon": 5.3101,
+     "ek_tik_30g": 27.0174,
+     "ek_tik_30g_alt": 18.3154,
+     "ek_tik_30g_ust": 47.0348,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 17,
+     "tur": "sayfa",
+     "ad": "örnek arama 29",
+     "gosterim": 986,
+     "pozisyon": 5.1302,
+     "ek_tik_30g": 19.0106,
+     "ek_tik_30g_alt": 10.0973,
+     "ek_tik_30g_ust": 48.5043,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 15,
+     "tur": "ülke",
+     "ad": "bgd",
+     "gosterim": 1852,
+     "pozisyon": 10.1875,
+     "ek_tik_30g": 20.155,
+     "ek_tik_30g_alt": 11.7422,
+     "ek_tik_30g_ust": 57.2957,
+     "kanit": "Örnek kanıt satırı"
+    },
+    {
+     "sira": 26,
+     "tur": "ülke",
+     "ad": "mex",
+     "gosterim": 2332,
+     "pozisyon": 13.0668,
+     "ek_tik_30g": 15.4301,
+     "ek_tik_30g_alt": 17.367,
+     "ek_tik_30g_ust": 38.6391,
+     "kanit": "Örnek kanıt satırı"
+    }
+   ],
+   "yapay_zeka_botlari": [
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "GoogleOther",
+     "istek": 128853
+    },
+    {
+     "sinif": "yapay zekâ arama",
+     "bot_adi": "OAI-SearchBot",
+     "istek": 59961
+    },
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "GPTBot",
+     "istek": 6813
+    },
+    {
+     "sinif": "yapay zekâ arama",
+     "bot_adi": "PerplexityBot",
+     "istek": 6959
+    },
+    {
+     "sinif": "yapay zekâ eğitim",
+     "bot_adi": "Meta-ExternalAgent",
+     "istek": 5301
+    }
+   ],
+   "cloudflare_donem": [
+    "2026-12-02",
+    "2026-12-13"
+   ],
+   "cloudflare_istek": 385718,
+   "seo": {
+    "gun": "2026-12-14",
+    "genel": 86,
+    "sayfa": 29,
+    "kategoriler": [
+     {
+      "kategori": "perf",
+      "puan": 96,
+      "gecen": 177,
+      "uyari": 121,
+      "hata": 7
+     },
+     {
+      "kategori": "social",
+      "puan": 73,
+      "gecen": 91,
+      "uyari": 24,
+      "hata": 0
+     },
+     {
+      "kategori": "geo",
+      "puan": 93,
+      "gecen": 59,
+      "uyari": 172,
+      "hata": 6
+     },
+     {
+      "kategori": "content",
+      "puan": 83,
+      "gecen": 753,
+      "uyari": 90,
+      "hata": 21
+     },
+     {
+      "kategori": "eeat",
+      "puan": 73,
+      "gecen": 280,
+      "uyari": 99,
+      "hata": 0
+     },
+     {
+      "kategori": "security",
+      "puan": 67,
+      "gecen": 285,
+      "uyari": 176,
+      "hata": 0
+     },
+     {
+      "kategori": "schema",
+      "puan": 93,
+      "gecen": 551,
+      "uyari": 39,
+      "hata": 2
+     },
+     {
+      "kategori": "a11y",
+      "puan": 79,
+      "gecen": 1148,
+      "uyari": 57,
+      "hata": 5
+     },
+     {
+      "kategori": "links",
+      "puan": 94,
+      "gecen": 512,
+      "uyari": 24,
+      "hata": 1
+     },
+     {
+      "kategori": "technical",
+      "puan": 94,
+      "gecen": 313,
+      "uyari": 4,
+      "hata": 0
+     },
+     {
+      "kategori": "crawl",
+      "puan": 85,
+      "gecen": 667,
+      "uyari": 27,
+      "hata": 0
+     },
+     {
+      "kategori": "url",
+      "puan": 66,
+      "gecen": 197,
+      "uyari": 5,
+      "hata": 0
+     }
+    ],
+    "bulgular": [
+     {
+      "kategori": "schema",
+      "kural": "schema-required-fields",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/34"
+     },
+     {
+      "kategori": "schema",
+      "kural": "schema-required-fields",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/35"
+     },
+     {
+      "kategori": "geo",
+      "kural": "geo-schema-drift",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/35"
+     },
+     {
+      "kategori": "perf",
+      "kural": "perf-dom-size",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/36"
+     },
+     {
+      "kategori": "geo",
+      "kural": "geo-schema-drift",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/37"
+     },
+     {
+      "kategori": "geo",
+      "kural": "geo-schema-drift",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/38"
+     },
+     {
+      "kategori": "geo",
+      "kural": "geo-schema-drift",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/39"
+     },
+     {
+      "kategori": "htmlval",
+      "kural": "htmlval-size-limit",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/36"
+     },
+     {
+      "kategori": "perf",
+      "kural": "perf-page-weight",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/36"
+     },
+     {
+      "kategori": "a11y",
+      "kural": "a11y-link-text",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/36"
+     },
+     {
+      "kategori": "a11y",
+      "kural": "a11y-link-text",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/35"
+     },
+     {
+      "kategori": "a11y",
+      "kural": "a11y-link-text",
+      "durum": "fail",
+      "mesaj": "Örnek denetim bulgusu",
+      "sayfa": "https://demo.example/sayfa/40"
+     }
+    ]
+   }
+  }
+ },
+ "oneriler": {
+  "uretim": "2026-12-20T08:43:08",
+  "kayit": 16199,
+  "dugum": 6954,
+  "gun": 28,
+  "kartlar": [
+   {
+    "tur": "sorgu_kumesi",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/3",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "eylem": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "sorgu": 8,
+     "gosterim": 2373,
+     "tiklama": 0,
+     "to": 0.0,
+     "to_alt": 0.0,
+     "to_ust": 0.0026,
+     "pozisyon": 6.455
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "sorgu_kumesi",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/9",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "eylem": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "sorgu": 6,
+     "gosterim": 1235,
+     "tiklama": 0,
+     "to": 0.0,
+     "to_alt": 0.0,
+     "to_ust": 0.0049,
+     "pozisyon": 8.7362
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "sorgu_kumesi",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/11",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "eylem": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "sorgu": 19,
+     "gosterim": 577,
+     "tiklama": 0,
+     "to": 0.0,
+     "to_alt": 0.0,
+     "to_ust": 0.0056,
+     "pozisyon": 24.5358
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "sorgu_kumesi",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/12",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "eylem": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "sorgu": 10,
+     "gosterim": 928,
+     "tiklama": 0,
+     "to": 0.0,
+     "to_alt": 0.0,
+     "to_ust": 0.0092,
+     "pozisyon": 64.0649
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "sorgu_kumesi",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/41",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "eylem": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "sorgu": 40,
+     "gosterim": 511,
+     "tiklama": 0,
+     "to": 0.0,
+     "to_alt": 0.0,
+     "to_ust": 0.0101,
+     "pozisyon": 40.0202
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "sorgu_kumesi",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/42",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "eylem": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "sorgu": 3,
+     "gosterim": 538,
+     "tiklama": 0,
+     "to": 0.0,
+     "to_alt": 0.0,
+     "to_ust": 0.0091,
+     "pozisyon": 29.3528
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "ic_baglanti",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/25",
+    "hedef": "https://demo.example/sayfa/3",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "ortak_sorgu": 5,
+     "guclu_sira": 3.7882,
+     "zayif_sira": 8.2136
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "ic_baglanti",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/12",
+    "hedef": "https://demo.example/sayfa/43",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "ortak_sorgu": 7,
+     "guclu_sira": 51.4009,
+     "zayif_sira": 65.0607
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "ic_baglanti",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/41",
+    "hedef": "https://demo.example/sayfa/44",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "ortak_sorgu": 5,
+     "guclu_sira": 9.7283,
+     "zayif_sira": 15.7516
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "ic_baglanti",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/45",
+    "hedef": "https://demo.example/sayfa/46",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "ortak_sorgu": 9,
+     "guclu_sira": 38.5182,
+     "zayif_sira": 77.8406
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "ic_baglanti",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/47",
+    "hedef": "https://demo.example/sayfa/48",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "ortak_sorgu": 6,
+     "guclu_sira": 30.338,
+     "zayif_sira": 40.0417
+    },
+    "anlamli": null
+   },
+   {
+    "tur": "ic_baglanti",
+    "site": "demoa",
+    "sayfa": "https://demo.example/sayfa/49",
+    "hedef": "https://demo.example/sayfa/50",
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "metin": "Örnek öneri: bu sayfa sık gösteriliyor ama az tıklanıyor.",
+    "kanit": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "sayilar": {
+     "ortak_sorgu": 2,
+     "guclu_sira": 10.41,
+     "zayif_sira": 42.6592
+    },
+    "anlamli": null
+   }
+  ],
+  "egilim": {
+   "demoa": [
+    {
+     "sayfa": "https://demo.example/sayfa/1",
+     "tau": -0.0026,
+     "p": 1.2283,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/2",
+     "tau": 0.0034,
+     "p": 0.6351,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/3",
+     "tau": -0.0116,
+     "p": 1.2611,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/4",
+     "tau": 0.1863,
+     "p": 0.2223,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/5",
+     "tau": -0.0198,
+     "p": 0.9343,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/6",
+     "tau": 0.0038,
+     "p": 0.7706,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/8",
+     "tau": 0.0628,
+     "p": 1.2561,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/9",
+     "tau": -0.0066,
+     "p": 0.9278,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/7",
+     "tau": -0.036,
+     "p": 1.1717,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/10",
+     "tau": -0.0061,
+     "p": 0.6806,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/11",
+     "tau": 0.0321,
+     "p": 0.919,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/12",
+     "tau": 0.0913,
+     "p": 0.6364,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 26
+    }
+   ],
+   "demob": [
+    {
+     "sayfa": "https://demo.example/sayfa/22",
+     "tau": -0.0834,
+     "p": 0.687,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/24",
+     "tau": -0.121,
+     "p": 1.0675,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/25",
+     "tau": -0.193,
+     "p": 0.7835,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/26",
+     "tau": -0.2398,
+     "p": 0.8937,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/27",
+     "tau": -0.1957,
+     "p": 0.9715,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/28",
+     "tau": -0.2843,
+     "p": 1.2668,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/30",
+     "tau": -0.0212,
+     "p": 0.7669,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/31",
+     "tau": -0.0904,
+     "p": 1.2249,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/51",
+     "tau": 0.5584,
+     "p": 0.0899,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/52",
+     "tau": 0.0085,
+     "p": 0.7901,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/53",
+     "tau": -0.2882,
+     "p": 0.9954,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    },
+    {
+     "sayfa": "https://demo.example/sayfa/33",
+     "tau": -0.2515,
+     "p": 1.0432,
+     "anlamli": false,
+     "yontem": "Mann-Kendall eğilim testi",
+     "gun": 15
+    }
+   ]
+  }
+ },
+ "yz": {
+  "gun": 28,
+  "bot": {
+   "demoa": {
+    "tr": {
+     "yz_arama": 35277,
+     "yz_egitim": 36187,
+     "arama_motoru": 9976,
+     "botlar": {
+      "GoogleOther": 92313,
+      "OAI-SearchBot": 39055,
+      "Meta-ExternalAgent": 6761,
+      "GPTBot": 675,
+      "ClaudeBot": 524,
+      "PerplexityBot": 879,
+      "ChatGPT-User": 16,
+      "Claude-User": 18
+     },
+     "ilk": [
+      [
+       "/sayfa/54",
+       1894
+      ],
+      [
+       "/sayfa/55",
+       4364
+      ],
+      [
+       "/sayfa/56",
+       1644
+      ],
+      [
+       "/sayfa/57",
+       1712
+      ],
+      [
+       "/sayfa/58",
+       4919
+      ]
+     ]
+    },
+    "en": {
+     "yz_arama": 7288,
+     "yz_egitim": 19929,
+     "arama_motoru": 1414,
+     "botlar": {
+      "GoogleOther": 11790,
+      "OAI-SearchBot": 4095,
+      "GPTBot": 1910,
+      "ClaudeBot": 3071,
+      "ChatGPT-User": 3,
+      "PerplexityBot": 1
+     },
+     "ilk": [
+      [
+       "/sayfa/59",
+       522
+      ],
+      [
+       "/sayfa/60",
+       570
+      ],
+      [
+       "/sayfa/61",
+       1659
+      ],
+      [
+       "/sayfa/62",
+       1327
+      ],
+      [
+       "/sayfa/63",
+       1548
+      ]
+     ]
+    },
+    "fr": {
+     "yz_arama": 0,
+     "yz_egitim": 0,
+     "arama_motoru": 0,
+     "botlar": {},
+     "ilk": []
+    },
+    "es": {
+     "yz_arama": 0,
+     "yz_egitim": 0,
+     "arama_motoru": 0,
+     "botlar": {},
+     "ilk": []
+    }
+   },
+   "demob": {
+    "tr": {
+     "yz_arama": 0,
+     "yz_egitim": 0,
+     "arama_motoru": 0,
+     "botlar": {},
+     "ilk": []
+    },
+    "en": {
+     "yz_arama": 37203,
+     "yz_egitim": 46858,
+     "arama_motoru": 8743,
+     "botlar": {
+      "OAI-SearchBot": 86098,
+      "GoogleOther": 38459,
+      "GPTBot": 2553,
+      "Meta-ExternalAgent": 2761,
+      "ClaudeBot": 1230,
+      "PerplexityBot": 1088,
+      "ChatGPT-User": 157,
+      "DuckAssistBot": 50,
+      "YouBot": 4,
+      "Claude-User": 2
+     },
+     "ilk": [
+      [
+       "/sayfa/64",
+       2369
+      ],
+      [
+       "/sayfa/65",
+       7773
+      ],
+      [
+       "/sayfa/56",
+       2067
+      ],
+      [
+       "/sayfa/66",
+       2083
+      ],
+      [
+       "/sayfa/67",
+       5236
+      ]
+     ]
+    },
+    "fr": {
+     "yz_arama": 15069,
+     "yz_egitim": 41616,
+     "arama_motoru": 5284,
+     "botlar": {
+      "GoogleOther": 41175,
+      "OAI-SearchBot": 5896,
+      "GPTBot": 1157,
+      "Meta-ExternalAgent": 1704,
+      "PerplexityBot": 514,
+      "Claude-SearchBot": 1
+     },
+     "ilk": [
+      [
+       "/sayfa/68",
+       1641
+      ],
+      [
+       "/sayfa/69",
+       2815
+      ],
+      [
+       "/sayfa/70",
+       2709
+      ],
+      [
+       "/sayfa/71",
+       1497
+      ],
+      [
+       "/sayfa/72",
+       1054
+      ]
+     ]
+    },
+    "es": {
+     "yz_arama": 17072,
+     "yz_egitim": 31832,
+     "arama_motoru": 4868,
+     "botlar": {
+      "GoogleOther": 9952,
+      "OAI-SearchBot": 26195,
+      "GPTBot": 1860,
+      "Meta-ExternalAgent": 2411,
+      "PerplexityBot": 1446
+     },
+     "ilk": [
+      [
+       "/sayfa/73",
+       3339
+      ],
+      [
+       "/sayfa/74",
+       1850
+      ],
+      [
+       "/sayfa/75",
+       2737
+      ],
+      [
+       "/sayfa/76",
+       1410
+      ],
+      [
+       "/sayfa/77",
+       1440
+      ]
+     ]
+    }
+   }
+  },
+  "yonlendirme": {
+   "gun": 25,
+   "toplam": 14,
+   "kaynak": {
+    "ChatGPT": 20,
+    "Gemini": 5
+   },
+   "gunluk": {
+    "2026-11-26": 0,
+    "2026-11-27": 0,
+    "2026-11-28": 0,
+    "2026-11-29": 0,
+    "2026-11-30": 1,
+    "2026-12-01": 0,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 1,
+    "2026-12-05": 0,
+    "2026-12-06": 0,
+    "2026-12-07": 0,
+    "2026-12-08": 0,
+    "2026-12-09": 1,
+    "2026-12-10": 0,
+    "2026-12-11": 1,
+    "2026-12-12": 2,
+    "2026-12-13": 3,
+    "2026-12-14": 0,
+    "2026-12-15": 3,
+    "2026-12-16": 0,
+    "2026-12-17": 0,
+    "2026-12-18": 1,
+    "2026-12-19": 0,
+    "2026-12-20": 0
+   }
+  },
+  "alinti": {
+   "durum": "tasarım",
+   "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+   "elle": "Örnek: ayda bir elle test",
+   "tasarim": "örnek"
+  }
+ },
+ "haftalik": {
+  "sema": "gorunurluk-haftalik/1",
+  "hafta": "2026-W51",
+  "uretim": "2026-12-14T08:47:41",
+  "donem": {
+   "bas": "2026-12-08",
+   "bit": "2026-12-14"
+  },
+  "aday_sayisi": 72,
+  "isler": [
+   {
+    "is_kimligi": "2026-W51-01",
+    "anahtar": "ornek-19237",
+    "tur": "taraniyor_gorunmuyor",
+    "duzeltme_turu": "dizin_karari",
+    "site": "demob",
+    "kural": null,
+    "sayfalar": [
+     {
+      "site": "demob",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/78",
+      "url": "https://demo.example/sayfa/79",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "googlebot": 201,
+     "gosterim": 0,
+     "gun_sayisi": 3,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 165.1141
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      22,
+      33
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-02",
+    "anahtar": "ornek-68476",
+    "tur": "taraniyor_gorunmuyor",
+    "duzeltme_turu": "dizin_karari",
+    "site": "demob",
+    "kural": null,
+    "sayfalar": [
+     {
+      "site": "demob",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/68",
+      "url": "https://demo.example/sayfa/80",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "googlebot": 33,
+     "gosterim": 0,
+     "gun_sayisi": 5,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 2.8945
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      21,
+      48
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-03",
+    "anahtar": "ornek-19105",
+    "tur": "taraniyor_gorunmuyor",
+    "duzeltme_turu": "dizin_karari",
+    "site": "demoa",
+    "kural": null,
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/81",
+      "url": "https://demo.example/sayfa/82",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "googlebot": 16,
+     "gosterim": 0,
+     "gun_sayisi": 2,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 2.8828
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      17,
+      34
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-04",
+    "anahtar": "ornek-42688",
+    "tur": "taraniyor_gorunmuyor",
+    "duzeltme_turu": "dizin_karari",
+    "site": "demoa",
+    "kural": null,
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/83",
+      "url": "https://demo.example/sayfa/84",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "googlebot": 54,
+     "gosterim": 0,
+     "gun_sayisi": 5,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 2.326
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      6,
+      34
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-05",
+    "anahtar": "ornek-40338",
+    "tur": "taraniyor_gorunmuyor",
+    "duzeltme_turu": "dizin_karari",
+    "site": "demoa",
+    "kural": null,
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/85",
+      "url": "https://demo.example/sayfa/86",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "googlebot": 31,
+     "gosterim": 0,
+     "gun_sayisi": 2,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 1.3143
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      21,
+      49
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-06",
+    "anahtar": "ornek-73313",
+    "tur": "taraniyor_gorunmuyor",
+    "duzeltme_turu": "dizin_karari",
+    "site": "demoa",
+    "kural": null,
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/87",
+      "url": "https://demo.example/sayfa/88",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "googlebot": 8,
+     "gosterim": 0,
+     "gun_sayisi": 5,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 1.4014
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      21,
+      38
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-07",
+    "anahtar": "ornek-58824",
+    "tur": "geo_hazirlik",
+    "duzeltme_turu": "geo_duzelt",
+    "site": "örnek",
+    "kural": "geo-agents-md",
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/56",
+      "url": "https://demo.example/sayfa/89",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "sayfa": 29,
+     "hafta": 2,
+     "agirlik": 3,
+     "hata": 0,
+     "uyari": 46,
+     "kural": "geo-agents-md",
+     "siteler": [
+      "demoa",
+      "demob"
+     ],
+     "gun_sayisi": 6,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 0.0
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      12,
+      52
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-08",
+    "anahtar": "ornek-3673",
+    "tur": "geo_hazirlik",
+    "duzeltme_turu": "geo_duzelt",
+    "site": "örnek",
+    "kural": "geo-llms-txt",
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/56",
+      "url": "https://demo.example/sayfa/89",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "sayfa": 56,
+     "hafta": 3,
+     "agirlik": 18,
+     "hata": 0,
+     "uyari": 59,
+     "kural": "geo-llms-txt",
+     "siteler": [
+      "demoa",
+      "demob"
+     ],
+     "gun_sayisi": 6,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 0.0
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      14,
+      46
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-09",
+    "anahtar": "ornek-82823",
+    "tur": "geo_hazirlik",
+    "duzeltme_turu": "geo_duzelt",
+    "site": "örnek",
+    "kural": "geo-markdown-response",
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/56",
+      "url": "https://demo.example/sayfa/89",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "sayfa": 55,
+     "hafta": 5,
+     "agirlik": 3,
+     "hata": 0,
+     "uyari": 66,
+     "kural": "geo-markdown-response",
+     "siteler": [
+      "demoa",
+      "demob"
+     ],
+     "gun_sayisi": 7,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 0.0
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      19,
+      33
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-10",
+    "anahtar": "ornek-57372",
+    "tur": "geo_hazirlik",
+    "duzeltme_turu": "geo_duzelt",
+    "site": "örnek",
+    "kural": "geo-well-known",
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/56",
+      "url": "https://demo.example/sayfa/89",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "/sayfa/90",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "sayfa": 58,
+     "hafta": 5,
+     "agirlik": 1,
+     "hata": 0,
+     "uyari": 40,
+     "kural": "geo-well-known",
+     "siteler": [
+      "demoa",
+      "demob"
+     ],
+     "gun_sayisi": 4,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 0.0
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      21,
+      53
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-11",
+    "anahtar": "ornek-19205",
+    "tur": "seo_hata",
+    "duzeltme_turu": "seo_duzelt",
+    "site": "örnek",
+    "kural": "content-text-html-ratio",
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/56",
+      "url": "https://demo.example/sayfa/89",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "sayfa": 37,
+     "hafta": 2,
+     "agirlik": 5,
+     "hata": 40,
+     "uyari": 0,
+     "kural": "content-text-html-ratio",
+     "siteler": [
+      "demoa",
+      "demob"
+     ],
+     "gun_sayisi": 3,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 0.0
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      6,
+      23
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   },
+   {
+    "is_kimligi": "2026-W51-12",
+    "anahtar": "ornek-93308",
+    "tur": "geo_hazirlik",
+    "duzeltme_turu": "geo_duzelt",
+    "site": "örnek",
+    "kural": "geo-markdown-page",
+    "sayfalar": [
+     {
+      "site": "demoa",
+      "alan": "https://demo.example",
+      "yol": "/sayfa/55",
+      "url": "https://demo.example/sayfa/15",
+      "rol": "duzeltilecek"
+     }
+    ],
+    "baslik": "Sayfa başlığı arama niyetiyle uyuşmuyor",
+    "neden": "Örnek gerekçe: gösterim yüksek, tıklama oranı düşük.",
+    "oneri": "Başlığı ve açıklamayı arama sorusuna göre yeniden yaz.",
+    "kanit": {
+     "sayfa": 20,
+     "hafta": 4,
+     "agirlik": 1,
+     "hata": 0,
+     "uyari": 59,
+     "kural": "geo-markdown-page",
+     "siteler": [
+      "demoa",
+      "demob"
+     ],
+     "gun_sayisi": 3,
+     "ilk_gun": "2026-12-11",
+     "son_gun": "2026-12-14",
+     "buyume": 0.0
+    },
+    "etki_notu": null,
+    "kanit_metin": [
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı",
+     "Örnek kanıt satırı"
+    ],
+    "olcum": {
+     "metrikler": [
+      "gosterim"
+     ],
+     "gunler": [
+      15,
+      35
+     ]
+    },
+    "karsi_site_gerekli": true,
+    "ek_anahtarlar": []
+   }
+  ],
+  "issue": null,
+  "issue_url": null
+ },
+ "etki": {
+  "uretim": "2026-12-20T08:43:12",
+  "olcumler": [
+   {
+    "kimlik": "ornek-8834",
+    "site": "demoa",
+    "yol": "/sayfa/91",
+    "sayfa": "https://demo.example/sayfa/92",
+    "yayin": "2026-12-12",
+    "pr": 16,
+    "issue": 9,
+    "isler": [
+     "2026-W50-01"
+    ],
+    "ufuklar": [
+     {
+      "gun": 14,
+      "durum": "bekliyor",
+      "hazir_tarih": "2026-12-29"
+     },
+     {
+      "gun": 28,
+      "durum": "bekliyor",
+      "hazir_tarih": "2027-01-12"
+     }
+    ],
+    "karar": "bekliyor",
+    "geri_al": false,
+    "ayristirilamaz": false,
+    "ayristirilamaz_not": null
+   },
+   {
+    "kimlik": "ornek-89026",
+    "site": "demob",
+    "yol": "/sayfa/91",
+    "sayfa": "https://demo.example/sayfa/93",
+    "yayin": "2026-12-12",
+    "pr": 16,
+    "issue": 9,
+    "isler": [
+     "2026-W50-01"
+    ],
+    "ufuklar": [
+     {
+      "gun": 14,
+      "durum": "bekliyor",
+      "hazir_tarih": "2026-12-29"
+     },
+     {
+      "gun": 28,
+      "durum": "bekliyor",
+      "hazir_tarih": "2027-01-12"
+     }
+    ],
+    "karar": "bekliyor",
+    "geri_al": false,
+    "ayristirilamaz": false,
+    "ayristirilamaz_not": null
+   },
+   {
+    "kimlik": "ornek-73241",
+    "site": "demob",
+    "yol": "/sayfa/94",
+    "sayfa": "https://demo.example/sayfa/25",
+    "yayin": "2026-12-12",
+    "pr": 15,
+    "issue": 12,
+    "isler": [
+     "2026-W50-03"
+    ],
+    "ufuklar": [
+     {
+      "gun": 14,
+      "durum": "bekliyor",
+      "hazir_tarih": "2026-12-29"
+     },
+     {
+      "gun": 28,
+      "durum": "bekliyor",
+      "hazir_tarih": "2027-01-12"
+     }
+    ],
+    "karar": "bekliyor",
+    "geri_al": false,
+    "ayristirilamaz": false,
+    "ayristirilamaz_not": null
+   }
+  ],
+  "yontem": "Önce 28 gün, sonra 14 ve 28 gün. Tıklama oranı: iki oran Z testi + Wilson aralığı; sıra: Mann-Whitney U. Bütün testler Holm düzeltmeli, α = 0,05."
+ },
+ "geri_bildirim": []
+}
