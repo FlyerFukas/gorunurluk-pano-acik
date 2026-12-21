@@ -1,5 +1,9 @@
 # gorunurluk-pano-acik
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Kurgusal bir sitenin tıklama, gösterim, denetim puanı ve günlük seyri" width="100%">
+</p>
+
 [English](README.md)
 
 **Sitelerinin aramadaki ve yapay zekâ botlarındaki durumunu gösteren, düzeltmeleri aynı sayfadan onaylatan pano.**
