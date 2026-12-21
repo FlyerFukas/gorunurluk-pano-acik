@@ -1,7 +1,7 @@
 # gorunurluk-pano-acik
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Dashboard with clicks, impressions, audit scores and a daily trend for a fictional site" width="100%">
+  <img src=".github/kapak.gif" alt="Clicks, views and audit score counting up over a daily trend for a fictional site" width="100%">
 </p>
 
 <p align="center"><b>See how your sites do in search and with AI crawlers, then approve fixes from the same page.</b></p>
