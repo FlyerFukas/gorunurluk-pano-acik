@@ -1,4 +1,4 @@
-# gorunurluk-pano-acik
+# Visibility Dashboard
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Clicks, views and audit score counting up over a daily trend for a fictional site" width="100%">
@@ -22,8 +22,8 @@ I run two sites and wanted one page that says what changed this week and what to
 ## Try it
 
 ```bash
-git clone https://github.com/FlyerFukas/gorunurluk-pano-acik.git
-cd gorunurluk-pano-acik
+git clone https://github.com/FlyerFukas/visibility-dashboard.git
+cd visibility-dashboard
 python -m http.server 8000     # open http://localhost:8000
 ```
 

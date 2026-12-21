@@ -7,7 +7,7 @@
 > *Free for personal, educational, research and nonprofit use. Any business or
 > commercial use requires a separate paid license.*
 
-gorunurluk-pano-acik deposundaki özgün metni **Furkan Akduman**'a aittir. Depo
+visibility-dashboard deposundaki özgün metni **Furkan Akduman**'a aittir. Depo
 herkese açıktır; bu, yazılımın serbestçe ticarileştirilebileceği anlamına
 gelmez.
 
@@ -28,7 +28,7 @@ gelmez.
 
 ## İletişim
 
-- **GitHub:** [gorunurluk-pano-acik issues](https://github.com/FlyerFukas/gorunurluk-pano-acik/issues)
+- **GitHub:** [visibility-dashboard issues](https://github.com/FlyerFukas/visibility-dashboard/issues)
 - **LinkedIn:** [linkedin.com/in/furkanakduman](https://www.linkedin.com/in/furkanakduman/) (gizli konular için doğrudan mesaj)
 
 ## Sorumluluk

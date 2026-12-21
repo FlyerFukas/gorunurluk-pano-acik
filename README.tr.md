@@ -1,4 +1,4 @@
-# gorunurluk-pano-acik
+# Görünürlük Panosu
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Kurgusal bir sitenin tıklama, gösterim, denetim puanı ve günlük seyri" width="100%">
@@ -11,8 +11,8 @@
 İki sitem var ve bu hafta neyin değiştiğini, sırada neyi düzelteceğimi tek sayfada görmek istedim. Buradaki siteler ve sayılar kurgusal.
 
 ```bash
-git clone https://github.com/FlyerFukas/gorunurluk-pano-acik.git
-cd gorunurluk-pano-acik
+git clone https://github.com/FlyerFukas/visibility-dashboard.git
+cd visibility-dashboard
 python -m http.server 8000     # http://localhost:8000
 ```
 
